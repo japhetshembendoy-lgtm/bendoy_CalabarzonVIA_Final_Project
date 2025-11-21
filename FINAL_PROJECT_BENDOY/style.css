@@ -1,0 +1,440 @@
+:root {
+    --primary-color: #292936;
+
+    --secondary-color: #28a745;
+
+    --background-light: #c28989;
+    --text-dark: #181815;
+    --text-light: #abada2;
+    --box-shadow: 0 4px 8px rgba(221, 214, 214, 0.1);
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-light);
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+}
+
+h2 {
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 5px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+
+
+.header {
+    padding: 250px;
+    background-position: center;
+    background-image: url('img/calabarzon\ department.jpg');
+}
+
+.header h1 {
+    color: black;
+    text-shadow: 2px 1px rgba(0, 0, 0, 0.500);
+}
+
+
+nav {
+    background: var(--primary-color);
+    padding: 0px;
+    box-shadow: var(--box-shadow);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: var(--background-light) 0.3s;
+}
+
+nav ul li a:hover {
+    background: #0056b3;
+
+    font-size: large;
+}
+
+
+footer {
+    background: var(--text-dark);
+    color: var(--text-light);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+
+
+.image-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+}
+
+
+
+.destination-spot {
+    background: var(--text-light);
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 2px;
+
+}
+
+.destination-spot img {
+    width: 300px;
+
+    max-width: 1000%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+
+    transition: 0.2s;
+
+}
+
+.destination-spot img:hover {
+    width: 350px;
+
+    max-width: 1000%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+    transition: 0.2s;
+}
+
+.destination-spot h2 {
+    width: 100%;
+
+    border-bottom: none;
+    margin-top: 0;
+    color: #232423;
+}
+
+.destination-spot p {
+    flex-grow: 1;
+
+}
+
+
+
+.category {
+    background: var(--text-light);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+}
+
+.category ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.category li {
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--background-light);
+    display: flex;
+    align-items: center;
+}
+
+.category li::before {
+
+    content: '→';
+    color: var(--secondary-color);
+    font-weight: bold;
+    margin-right: px;
+}
+
+.category img {
+
+    width: 280px;
+    height: 250px;
+    margin-right: 10px;
+    vertical-align: middle;
+    transition: 0.2s;
+}
+
+.category img:hover {
+
+    transition: 0.2s;
+    width: 300px;
+    height: 270px;
+
+}
+
+
+
+.history-section,
+.culture-section {
+    background: var(--text-light);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+}
+
+.culture-section ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.history-section img {
+    height: 300px;
+    width: auto;
+    transition: 0.2s;
+}
+
+.history-section img:hover {
+    transition: 0.2s;
+    height: 320px;
+    width: auto;
+}
+
+.culture-section img {
+    height: 300px;
+    width: auto;
+    transition: 0.2s;
+}
+
+.culture-section img:hover{
+    transition: 0.2s;
+    height:320px;
+    width: auto;
+}
+
+.title {
+    background-image: url("img/history\ and\ culture.jpg");
+    background-position: center ;
+    max-width: auto;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+    color: white;
+    transition: 0.2s;
+} 
+
+.plan {
+background-image: url("img/airplane.jpg");
+    background-position: center;
+    max-width: auto;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+    color: white;
+    transition: 0.2s;
+
+}
+
+.activity {
+background-image: url("img/dirt\ bike.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: auto;
+    height: 250px;
+   
+    border-radius: 6px;
+    flex-shrink: 0;
+    color: white;
+    transition: 0.2s;
+
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: var(--text-light);
+    box-shadow: var(--box-shadow);
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+thead {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+}
+
+tr:nth-child(even) {
+    background-color: var(--background-light);
+
+}
+
+
+.travel-tips ul,
+.packing-checklist ul {
+    list-style: disc;
+    padding-left: 30px;
+    margin-top: 15px;
+}
+
+.travel-tips li,
+.packing-checklist li {
+    margin-bottom: 8px;
+}
+
+
+.contact-form form {
+    background: var(--text-light);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+    display: grid;
+    grid-template-columns: 1fr;
+
+    gap: 15px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="date"],
+.contact-form input[type="number"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.contact-form button {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #1e7e34;
+}
+
+
+
+@media (max-width: 992px) {
+    .image-grid {
+        grid-template-columns: repeat(3, 1fr);
+
+    }
+}
+
+@media (max-width: 768px) {
+
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero {
+        height: 300px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5em;
+    }
+
+
+    .image-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .destination-spot {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .destination-spot img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+
+
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .contact-form form {
+        gap: 10px;
+    }
+}
